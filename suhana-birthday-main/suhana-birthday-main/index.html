@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Suhana ✨</title>
+<meta name="description" content="A little late, but with all the best wishes. Two ways to open it 🌸">
+<meta property="og:title" content="Happy Birthday, Suhana ✨">
+<meta property="og:description" content="A little late, but with all the best wishes. Two ways to open it 🌸">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ayaan48.github.io/suhana-birthday/">
+<meta property="og:image" content="https://ayaan48.github.io/suhana-birthday/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f9dfe8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600&family=Dancing+Script:wght@500;600&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Fredoka:wght@500;600;700&family=Great+Vibes&family=Itim&family=Poppins:wght@800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-scene="landing">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petalGrad" cx="50" cy="50" r="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d9467f"/>
+      <stop offset=".3" stop-color="#ee86ad"/>
+      <stop offset=".72" stop-color="#fbc6da"/>
+      <stop offset="1" stop-color="#fff0f6"/>
+    </radialGradient>
+    <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/>
+      <stop offset=".45" stop-color="#ff9a2e"/>
+      <stop offset="1" stop-color="#ffe27a"/>
+    </linearGradient>
+    <symbol id="blossom" viewBox="0 0 100 100">
+      <g fill="url(#petalGrad)" stroke="#f19dbd" stroke-width=".8">
+        <path id="bpetal" d="M50 50C39 40 33 25 41 12Q45.5 15 50 19Q54.5 15 59 12C67 25 61 40 50 50Z"/>
+        <use href="#bpetal" transform="rotate(72 50 50)"/>
+        <use href="#bpetal" transform="rotate(144 50 50)"/>
+        <use href="#bpetal" transform="rotate(216 50 50)"/>
+        <use href="#bpetal" transform="rotate(288 50 50)"/>
+      </g>
+      <g stroke="#c93a72" stroke-width="1" stroke-linecap="round">
+        <path d="M50 50L50 36M50 50L61 41M50 50L64 52M50 50L58 62M50 50L45 63M50 50L37 56M50 50L36 45M50 50L42 38"/>
+      </g>
+      <g fill="#ffd36e">
+        <circle cx="50" cy="36" r="1.9"/><circle cx="61" cy="41" r="1.9"/><circle cx="64" cy="52" r="1.9"/><circle cx="58" cy="62" r="1.9"/>
+        <circle cx="45" cy="63" r="1.9"/><circle cx="37" cy="56" r="1.9"/><circle cx="36" cy="45" r="1.9"/><circle cx="42" cy="38" r="1.9"/>
+      </g>
+      <circle cx="50" cy="50" r="3.4" fill="#e05a8e"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main id="app">
+
+  <!-- ============ LANDING: choose a way ============ -->
+  <section class="scene landing is-active" id="landing" aria-label="Choose how to open your wishes">
+    <div class="petals" aria-hidden="true"></div>
+    <div class="landing__inner">
+      <p class="landing__date"><span>13 · 12</span><i></i><span class="js-late">a little late</span></p>
+      <h1 class="landing__title"><span class="l1">Happy Birthday</span><span class="l2">Suhana</span></h1>
+      <p class="landing__lede">Yes, these wishes are <b class="js-late">a little late</b> 🙈 So to make up for it, you get <b>two ways</b> to open them. Pick one, then come back for the other.</p>
+      <div class="ways">
+        <button class="way way--blossom" data-way="1" type="button">
+          <span class="way__seen">✓ opened</span>
+          <svg class="way__art" viewBox="0 0 100 100" aria-hidden="true"><use href="#blossom"/></svg>
+          <span class="way__num">Way 01</span>
+          <span class="way__name">The Blossom Path</span>
+          <span class="way__desc">a secret code, a cake to cut, and a letter</span>
+          <span class="way__go">Open <b>→</b></span>
+        </button>
+        <button class="way way--stars" data-way="2" type="button">
+          <span class="way__seen">✓ opened</span>
+          <svg class="way__art" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M62 18a34 34 0 1 0 22 56A30 30 0 1 1 62 18Z" fill="#ffe7a3"/>
+            <path d="M28 22l2.6 6.4L37 31l-6.4 2.6L28 40l-2.6-6.4L19 31l6.4-2.6Z" fill="#ff9ccc"/>
+            <path d="M80 12l1.6 3.9 3.9 1.6-3.9 1.6L80 23l-1.6-3.9-3.9-1.6 3.9-1.6Z" fill="#fff"/>
+            <circle cx="16" cy="70" r="1.6" fill="#fff"/><circle cx="88" cy="88" r="1.3" fill="#ffc2df"/>
+          </svg>
+          <span class="way__num">Way 02</span>
+          <span class="way__name">The Starry Night</span>
+          <span class="way__desc">a countdown, a dancing cat, and a little photo book</span>
+          <span class="way__go">Open <b>→</b></span>
+        </button>
+      </div>
+      <p class="landing__sound">🔊 turn your sound on</p>
+    </div>
+  </section>
+
+  <!-- ============ WAY 01: THE BLOSSOM PATH ============ -->
+  <section class="scene w1-touch" id="w1-touch" aria-label="Touch the blossom">
+    <p class="touch__text">Touch the blossom</p>
+    <button class="roam" type="button" aria-label="Touch the blossom"><svg viewBox="0 0 100 100"><use href="#blossom"/></svg></button>
+  </section>
+
+  <section class="scene w1-lock" id="w1-lock" aria-label="Secret code">
+    <div class="lock">
+      <div class="lock__head">
+        <svg class="lock__blossom" viewBox="0 0 100 100" aria-hidden="true"><use href="#blossom"/></svg>
+        <h2 class="lock__title">For you, Sis</h2>
+        <p class="lock__sub">the secret code is your birthday <span>(DDMM)</span></p>
+        <div class="lock__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="lock__msg" aria-live="polite"></p>
+      </div>
+      <div class="keypad">
+        <button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button>
+        <button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button>
+        <button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button>
+        <span></span><button type="button" data-k="0">0</button><button type="button" data-k="del" aria-label="Delete">←</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene w1-touch2" id="w1-touch2" aria-label="Touch the blossom">
+    <button class="big-blossom" type="button" aria-label="Touch the blossom"><svg viewBox="0 0 100 100"><use href="#blossom"/></svg></button>
+    <p class="touch2__text">Touch the blossom</p>
+  </section>
+
+  <section class="scene w1-hello" id="w1-hello">
+    <div class="hello">
+      <canvas class="mini-cake" width="46" height="44" aria-hidden="true"></canvas>
+      <p class="hello__line"></p>
+      <p class="hello__line"></p>
+      <p class="hello__line"></p>
+      <p class="hello__line"></p>
+    </div>
+    <button class="next" type="button" data-next="w1-flame" aria-label="Next">→</button>
+  </section>
+
+  <section class="scene w1-flame" id="w1-flame">
+    <button class="flame-btn" type="button" aria-label="Light the candles">
+      <svg viewBox="0 0 40 52" aria-hidden="true">
+        <path d="M20 2C24 12 34 18 34 31a14 14 0 0 1-28 0c0-7 4-11 7-15 1 5 3 7 5 8-1-8 0-15 2-22Z" fill="url(#flameGrad)"/>
+        <path d="M20 26c3 4 7 6 7 11a7 7 0 0 1-14 0c0-4 3-6 4-9 1 2 2 3 3 3Z" fill="#fff6cf"/>
+      </svg>
+    </button>
+    <p class="flame__hint">tap to light the candles</p>
+  </section>
+
+  <section class="scene w1-cake" id="w1-cake">
+    <div class="cake-head">
+      <div class="head-a">
+        <h2 class="cake-title">Swipe to Cut the Cake! 🎂</h2>
+        <p class="cake-sub">drag your finger across the cake</p>
+      </div>
+      <div class="head-b">
+        <h2 class="hb-title">Happy Birthday, Sis!</h2>
+        <p class="hb-sub"></p>
+      </div>
+    </div>
+    <div class="cake-wrap">
+      <canvas class="cake-half" width="46" height="44" aria-hidden="true"></canvas>
+      <canvas class="cake-half" width="46" height="44" aria-hidden="true"></canvas>
+    </div>
+    <svg class="knife" aria-hidden="true"><polyline points=""/></svg>
+    <button class="next" type="button" data-next="w1-memories" aria-label="Next">→</button>
+  </section>
+
+  <section class="scene w1-memories" id="w1-memories">
+    <header class="mem-head">
+      <h2>Beautiful Memories</h2>
+      <i class="rule"></i>
+      <p>swipe the cards ✦</p>
+    </header>
+    <div class="stack"></div>
+    <p class="mem-cap" aria-live="polite"></p>
+    <button class="next" type="button" data-next="w1-lamp" aria-label="Next">→</button>
+  </section>
+
+  <section class="scene w1-lamp" id="w1-lamp">
+    <div class="lamp-glow" aria-hidden="true"></div>
+    <div class="lamp-dim" aria-hidden="true"></div>
+    <div class="lamp">
+      <i class="lamp__wire"></i>
+      <i class="lamp__cap"></i>
+      <div class="lamp__bulb">
+        <svg class="bulb-face" viewBox="0 0 100 100" aria-hidden="true">
+          <g class="face--off" fill="none" stroke="#8a3f61" stroke-width="3" stroke-linecap="round">
+            <path d="M33 47q5 4 10 0M57 47q5 4 10 0"/>
+            <path d="M45 62q5 2 10 0"/>
+          </g>
+          <g class="face--on">
+            <ellipse cx="38" cy="45" rx="4" ry="5.5" fill="#6d2a4b"/>
+            <ellipse cx="62" cy="45" rx="4" ry="5.5" fill="#6d2a4b"/>
+            <circle cx="39.5" cy="43" r="1.5" fill="#fff"/><circle cx="63.5" cy="43" r="1.5" fill="#fff"/>
+            <ellipse cx="29" cy="57" rx="6" ry="3.5" fill="#ff8fb5" opacity=".7"/>
+            <ellipse cx="71" cy="57" rx="6" ry="3.5" fill="#ff8fb5" opacity=".7"/>
+            <path d="M42 58q8 9 16 0" fill="none" stroke="#6d2a4b" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="lamp__pull">
+        <i class="lamp__chain"></i>
+        <button class="lamp__knob" type="button" aria-label="Pull the string to turn on the light"></button>
+      </div>
+      <p class="lamp__hint">pull the string</p>
+    </div>
+    <div class="letter">
+      <h2 class="letter__title">A letter, just for you</h2>
+      <article class="letter__card">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <header><h3>Happy Birthday ✨</h3><p>just for you</p></header>
+        <div class="letter__body"></div>
+      </article>
+      <div class="end-actions">
+        <button class="pill" type="button" data-act="again">↺ Start over</button>
+        <button class="pill pill--dark" type="button" data-act="way2">✨ Open Way 02</button>
+        <button class="pill" type="button" data-act="home">⌂ Home</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WAY 02: THE STARRY NIGHT ============ -->
+  <section class="scene w2-count" id="w2-count" aria-label="Countdown">
+    <canvas class="matrix" aria-hidden="true"></canvas>
+    <canvas class="ptext" aria-hidden="true"></canvas>
+    <button class="skip" type="button">skip ›</button>
+  </section>
+
+  <section class="scene w2-stars" id="w2-stars">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+
+    <div class="w2-stage w2-cat" role="button" tabindex="0" aria-label="Open your card">
+      <div class="candles" aria-label="Suhana"></div>
+      <div class="cat-frame"><img src="assets/dancing-cat.gif" alt="A kitten dancing, with the words Happy Birthday"></div>
+      <p class="tap-hint">tap to open your card ✉</p>
+    </div>
+
+    <div class="w2-stage w2-book">
+      <div class="note"><p class="note__text" aria-live="polite"></p></div>
+      <div class="book closed">
+        <div class="leaf">
+          <div class="face front cover">
+            <h4>for Suhana</h4>
+            <svg viewBox="0 0 200 210" aria-hidden="true">
+              <g stroke="#7a4b35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M-6 220 38 150" stroke="#7a4b35" stroke-width="40"/>
+                <path d="M-6 220 38 150" stroke="#fff3e3" stroke-width="34"/>
+                <path d="M206 220 162 150" stroke="#7a4b35" stroke-width="40"/>
+                <path d="M206 220 162 150" stroke="#fff3e3" stroke-width="34"/>
+              </g>
+              <g stroke="#7a4b35" stroke-width="2.5">
+                <rect x="58" y="92" width="84" height="60" rx="10" fill="#f6a5c0"/>
+                <path d="M58 106q0-14 14-14h56q14 0 14 14v6q-6 8-12 0-6 10-12 0-6 8-12 0-6 10-12 0-6 8-12 0-6 10-12 0-6 8-12 0Z" fill="#fff6f9"/>
+                <rect x="96" y="62" width="8" height="30" rx="2" fill="#c7b3ff"/>
+              </g>
+              <path d="M100 38c5 8 9 12 9 18a9 9 0 0 1-18 0c0-6 4-10 9-18Z" fill="url(#flameGrad)" class="cover-flame"/>
+              <g fill="#ffd56b"><circle cx="70" cy="128" r="3"/><circle cx="100" cy="134" r="3"/><circle cx="128" cy="126" r="3"/></g>
+              <g fill="#fff3e3" stroke="#7a4b35" stroke-width="2.5">
+                <ellipse cx="50" cy="146" rx="20" ry="17"/>
+                <ellipse cx="150" cy="146" rx="20" ry="17"/>
+              </g>
+              <g fill="#ff9fbf">
+                <ellipse cx="44" cy="138" rx="3.2" ry="4"/><ellipse cx="52" cy="135" rx="3.2" ry="4"/><ellipse cx="60" cy="140" rx="3.2" ry="4"/>
+                <ellipse cx="140" cy="140" rx="3.2" ry="4"/><ellipse cx="148" cy="135" rx="3.2" ry="4"/><ellipse cx="156" cy="138" rx="3.2" ry="4"/>
+                <ellipse cx="51" cy="151" rx="7" ry="5.5"/><ellipse cx="149" cy="151" rx="7" ry="5.5"/>
+              </g>
+              <g fill="#ffd56b">
+                <path d="M30 40l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4Z"/>
+                <path d="M170 60l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8Z"/>
+              </g>
+            </svg>
+            <p>13 · 12</p>
+          </div>
+          <div class="face back"><img src="assets/photos/suhana-1.jpg" alt="Photo of Suhana" style="object-position:50% 30%"></div>
+        </div>
+        <div class="leaf">
+          <div class="face front"><img src="assets/photos/suhana-2.jpg" alt="Photo of Suhana" style="object-position:50% 45%"></div>
+          <div class="face back"><img src="assets/photos/suhana-3.jpg" alt="Photo of Suhana" style="object-position:50% 25%"></div>
+        </div>
+        <div class="leaf">
+          <div class="face front"><img src="assets/photos/suhana-4.jpg" alt="Photo of Suhana" style="object-position:50% 35%"></div>
+          <div class="face back cat-page"><img src="assets/dancing-cat.gif" alt="A kitten dancing, with the words Happy Birthday"></div>
+        </div>
+        <div class="leaf">
+          <div class="face front page-text">
+            <p>Late, but with the warmest wishes.</p>
+            <p>Stay happy, stay blessed and keep shining, Sis ✦</p>
+            <p class="sign">— your brother</p>
+          </div>
+          <div class="face back backcover">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#blossom"/></svg>
+            <p>13 · 12</p>
+          </div>
+        </div>
+      </div>
+      <p class="tap-hint book-hint"></p>
+    </div>
+
+    <div class="w2-stage w2-finale">
+      <div class="constellation"></div>
+      <div class="finale-cap">
+        <h2>Happy Birthday, Sis</h2>
+        <p>Suhana Anjum · 13 December</p>
+        <div class="end-actions show">
+          <button class="pill pill--glass" type="button" data-act="again">↺ Watch again</button>
+          <button class="pill" type="button" data-act="way1">🌸 Open Way 01</button>
+          <button class="pill pill--glass" type="button" data-act="home">⌂ Home</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button class="chrome-btn back-btn" type="button" aria-label="Back">‹</button>
+<button class="chrome-btn music-btn" type="button" aria-label="Music on or off">♪</button>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="shield"></div>
+<div class="lightbox" hidden><img alt="Photo of Suhana"></div>
+<div class="gate" hidden><button type="button">🌸 tap to begin</button></div>
+
+</body>
+</html>
